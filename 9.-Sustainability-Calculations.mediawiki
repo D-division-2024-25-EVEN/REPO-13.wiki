@@ -1,3 +1,20 @@
+## 🧾 Final Corrected Embodied Energy Table
+
+| Consumables            | Quantity | Weight (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) |
+|------------------------|----------|-------------|-------------------------------|-----------------------------|
+| Acrylic sheet          | 1        | 0.033       | 117                           | 3.861                       |
+| Foam board             | 2        | 0.041       | 85                            | 3.485                       |
+| Servo motor            | 1        | 0.009       | 60 (estimated)              | 0.540                       |
+| Nylon rod              | 3        | 0.045       | 148                           | 6.660                       |
+| Nuts and bolts         | 10       | 0.038       | 32                            | 1.216                       |
+| Aluminium              | 1        | 0.024       | 155                           | 3.720                       |
+| *Combined (Al + N&B)| —        | **0.062*   | —                             | *4.936*                   |
+
+### 🔎 Notes:
+- All weights for acrylic, foam board, and servo motor are derived from manual volume × density calculations.
+- Aluminium weight is approximated from notebook data.
+- Nuts and bolts & nylon rod weights are retained from initial values.
+- Total Embodied Energy = Weight × Unit Embodied Energy.
 <!DOCTYPE html>
 <html lang="en">
 <head>
